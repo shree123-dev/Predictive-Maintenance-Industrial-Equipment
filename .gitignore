@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Large datasets
+dataset/*.csv
+dataset/*.csv.gz
+
+# Temporary files
+*.log
+.DS_Store
